@@ -7,7 +7,7 @@ use /scratch in this example, more traditional /net could be used instead.
 * Create an /etc/auto.master with these contents:
 
 ```
-# All xtreemfs volumes will be automounted in /scratch/xtfs`
+# All xtreemfs volumes will be automounted in /scratch/xtfs
 /scratch/xtfs   /etc/auto.xtfs
 #
 # Include /etc/auto.master.d/*.autofs
