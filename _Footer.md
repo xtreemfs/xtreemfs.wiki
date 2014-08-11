@@ -1,1 +1,0 @@
-This tutorial was contributed by Peter Keller, many thanks for that!
