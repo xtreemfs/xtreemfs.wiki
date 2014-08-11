@@ -34,3 +34,5 @@ shared -fstype=fuse,allow_other :mount.xtreemfs#mrc.example.com/volume-0
 `sudo /etc/init.d/autofs restart`
 
 * Do this for each machine on which you'd like to use autofs.
+
+This tutorial was contributed by Peter Keller, many thanks for that!
