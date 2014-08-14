@@ -1,5 +1,3 @@
-#summary XtreemFS hands-on session handout for students particpating at the Contrail Summer School 2013 (July 22-26, Almere, Netherlands).
-
 # 0. Introduction
 
 This tutorial was meant for students who took part in the XtreemFS hands-on session at the Contrail Summer School 2013 in Almere, Netherlands. The tutorial describes how to install a simple XtreemFS installation and then how to store and play a replicated video file and simulate the failure of a replica.
