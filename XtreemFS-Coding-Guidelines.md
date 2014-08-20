@@ -67,7 +67,12 @@ Example: `client: Added new cool feature (fixes issue #0)`.
 
 ## Git
 
-Please read the [XtreemFS Git Guidelines](#) and follow them.
+* Commit messages word wrapping:
+
+  > In my opinion (Michael), there's no need for hard word-wrapping. For example, Google Code fails to parse the first sentence of the commit message as description in the "Changes" view if the sentence is hard-wrapped.
+  > 
+  > Eclipse users, please disable the default: Window -> Preferences -> Team -> Git -> Commit Dialog -> [ ] Hard-wrap commit messages
+
 
 ## Coding Conventions
 
