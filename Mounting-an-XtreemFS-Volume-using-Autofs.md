@@ -24,10 +24,10 @@ use /scratch in this example, more traditional /net could be used instead.
 #
 +auto.master
 ```
-* Then create an /etc/auto.xtfs (which you'll have to modify for your MRC).
+* Then create an /etc/auto.xtfs (which you'll have to modify for your DIR).
 
 ```
-shared -fstype=fuse,allow_other :mount.xtreemfs#mrc.example.com/volume-0
+shared -fstype=fuse,allow_other :mount.xtreemfs#dir.example.com/volume-0
 ```
 *  Restart autofs (A command similar to this):
 
