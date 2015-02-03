@@ -1,4 +1,3 @@
-#Flink
 Requires:
 - Hadoop 2.x installation with XtreemFS as file system (see "Hadoop integration" in XtreemFS user guide)
 - Flink 0.8 or higher
