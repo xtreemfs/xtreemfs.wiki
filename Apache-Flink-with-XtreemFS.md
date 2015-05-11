@@ -25,7 +25,7 @@ Requires:
 
 1. Copy the XtreemFSHadoopClient.jar to ```$FLINK_HOME/lib/```
 2. Create a ```core-site.xml``` file as described in the "Hadoop integration" section in the XtreemFS user guide (the ```fs.default.name```key is not needed in this setup)
-3. Point the ```fs.hdfs.hadoopconf``` key in ```$FLINK_HOME/conf/flink-conf.yaml``` to the directory containing ```core-site.xml```
+3. Point the ```fs.hdfs.hadoopconf``` key in ```$FLINK_HOME/conf/flink-conf.yaml``` to the directory containing ```core-site.xml``` (note this path has to be absolute)
 4. Start a Flink Standalone session, e.g. ```$FLINK_HOME/bin/start-local.sh```
 
 Now you can run a Flink example to check if everything is running correctly:
