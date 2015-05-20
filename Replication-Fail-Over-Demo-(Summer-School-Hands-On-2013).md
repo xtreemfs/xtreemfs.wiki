@@ -297,7 +297,7 @@ When you run a truly distributed setup, you'll notice that more data is transfer
 nload -u K -U K
 ```
 
-The reason for this behavior is documented in our bug tracker: http://code.google.com/p/xtreemfs/issues/detail?id=295
+The reason for this behavior is documented in our bug tracker: https://github.com/xtreemfs/xtreemfs/issues/259
 
 Every write received by the primary replica results in a new version of the affected chunk. Due to a limitation in the current code, the complete chunk will be sent to the backup replicas, even if less data was updated by the client. For example, adding 8 kB to an existing chunk with the previous size 56 kB will result into transferring the complete new 64 kB chunk. 
 
