@@ -2,8 +2,6 @@
 
 This tutorial was meant for students who took part in the XtreemFS hands-on session at the Contrail Summer School 2013 in Almere, Netherlands. The tutorial describes how to install a simple XtreemFS installation and then how to store and play a replicated video file and simulate the failure of a replica.
 
-Before the hands-on session, a presentation about XtreemFS was held. The slides of the presentation are available as PDF: http://www.zib.de/berlin/demo/slides.pdf
-
 # 1. Setup a simple XtreemFS installation
 
 The tutorial assumes that XtreemFS will be installed on a single machine (to make things easy). You can use any supported Linux distribution - no matter if it's your private laptop or a virtual machine.
